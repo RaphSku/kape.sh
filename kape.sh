@@ -6,15 +6,15 @@ set -o pipefail
 ############################
 # METADATA                 #
 ############################
-VERSION="0.1.0"
+VERSION="0.1.1"
 
 ############################
 # REQUIRED VERSIONS        #
 ############################
-kubectl_version_pinned="1.32.7"
-kind_version_pinned="0.30.0"
-cilium_version_pinned="0.18.8"
-istioctl_version_pinned="1.28.0"
+kubectl_version_pinned="1.37.2"
+kind_version_pinned="0.33.0"
+cilium_version_pinned="0.20.1"
+istioctl_version_pinned="1.31.1"
 
 ############################
 # TEXT HIGHLIGHTING        #
