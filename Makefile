@@ -4,7 +4,7 @@ SHELL := /usr/bin/env bash
 KIND_CONFIG:=./examples/multi-node-cluster-without-cni-config.yaml
 KIND_CLUSTER_NAME:=$(shell yq '.name' $(KIND_CONFIG))
 
-CILIUM_VERSION:=1.18.4
+CILIUM_VERSION:=1.20.4
 
 ISTIO_CONFIG:=./examples/istio-operator.yaml
 ISTIO_GATEWAY_CONFIG:=./examples/istio-gateway-resources.yaml
